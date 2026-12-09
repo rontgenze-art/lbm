@@ -4,7 +4,8 @@ Halaman publik untuk Company Profile PT Lentera Buana Mandiri.
 
 - **Alamat:** https://rontgenze-art.github.io/lbm/
 - **PDF langsung:** https://rontgenze-art.github.io/lbm/profile.pdf
-- **QR code:** lihat folder `qr/` di perangkat (tidak diunggah ke repo)
+- **QR code:** https://rontgenze-art.github.io/lbm/qr/qr-lbm-card.png
+  (versi polos: https://rontgenze-art.github.io/lbm/qr/qr-lbm.png)
 
 Halaman `index.html` otomatis mengalihkan pengunjung ke `profile.pdf`.
 
